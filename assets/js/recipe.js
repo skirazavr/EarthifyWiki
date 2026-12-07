@@ -43,14 +43,54 @@ document.addEventListener("DOMContentLoaded", () => {
             color: "#7391C8"
         },
 
+        survivor_medallion: {
+            name: "Survivor's Medallion",
+            color: "#7391C8"
+        },
+
+        mountain_elixir: {
+            name: "Mountain Elixir",
+            color: "#FAE199"
+        },
+
+        forest_elixir: {
+            name: "Forest Elixir",
+            color: "#D88A73"
+        },
+
+        fir_oil: {
+            name: "Fir Oil",
+            color: "#D88A73"
+        },
+
         winter_flower: {
             name: "Winter Flower",
+            color: "#FAE199"
+        },
+
+        mahonia_berries: {
+            name: "Mahonia Berries",
+            color: "#FAE199"
+        },
+
+        mahonia_tea: {
+            name: "Mahonia Tea",
             color: "#FAE199"
         },
 
         rosewood_oil: {
             name: "Rosewood Oil",
             color: "#FAE199"
+        },
+
+        hunter_stew: {
+            name: "Hunter's Stew",
+            color: "#eaecf0"
+        },
+
+        cooked_duck_meat: {
+            name: "Cooked Duck",
+            color: "#eaecf0"
         },
 
         extractor: {

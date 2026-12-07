@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="theme-color" content="#11763b"/>
+    <title>Mountain Elixir - Earthify Wiki</title>
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png"/>
+    <link rel="stylesheet" href="/assets/styles/earthify.css"/>
+    <link rel="stylesheet" href="/assets/styles/recipe.css"/>
+</head>
+<body>
+<header class="header">
+    <div class="brand">
+        <a href="/" style="color: inherit; text-decoration: none;"></a>
+    </div>
+
+    <div class="search-container">
+        <label>
+            <input type="search" class="search-input" placeholder="Search">
+        </label>
+    </div>
+</header>
+
+<div class="wrapper">
+    <nav class="sidebar">
+        <h3>Navigation</h3>
+        <a href="/mobs">
+            <img src="/assets/images/spawn_eggs/fancy_chicken.svg" alt="Mobs">
+            <span>Mobs</span>
+        </a>
+        <a href="/biomes">
+            <img src="/assets/images/biomes/rosewood_grove.svg" alt="Rosewood Grove">
+            <span>Biomes</span>
+        </a>
+        <a href="/structures">Structures</a>
+        <a href="/items">
+            <img src="/assets/images/items/bestiary.svg" alt="Bestiary">
+            <span>Items</span>
+        </a>
+        <a href="/blocks">
+            <img src="/assets/images/blocks/extractor.svg" alt="Extractor">
+            <span>Blocks</span>
+        </a>
+    </nav>
+
+    <main class="main">
+        <h1>Mountain Elixir</h1>
+
+        <div class="article">
+            <div class="text">
+                <p>
+                    The <b>Mountain Elixir</b> is a
+                    <span style="color: #fae199"><b>Legendary</b></span>
+                    consumable added by Earthify.
+                </p>
+
+                <p>
+                    It is the second tier in the 3-step elixir progression chain
+                    (<a href="/items/forest_elixir">Forest Elixir</a> → Mountain Elixir →
+                    <a href="/items/mixture">Mixture</a>), greatly expanding health, reach, and fall resistance.
+                </p>
+
+                <hr>
+
+                <h2>Obtaining</h2>
+
+                <p>Mountain Elixir can only be obtained through crafting.</p>
+
+                <hr>
+
+                <h2>Crafting</h2>
+
+                <div class="recipe-wrapper">
+                    <div class="recipe-image"
+                         data-type="crafting"
+                         data-i1="ruby"
+                         data-i2="winter_flower"
+                         data-i3="ruby"
+                         data-i4="bone_shard"
+                         data-i5="forest_elixir"
+                         data-i6="bone_shard"
+                         data-i7="glow_berries"
+                         data-i8="rosewood_oil"
+                         data-i9="glow_berries"
+                         data-output="mountain_elixir">
+                    </div>
+                </div>
+
+                <hr>
+
+                <h2>Effects</h2>
+
+                <p>
+                    Drinking a Mountain Elixir clears all active harmful status effects, restores the player
+                    to full health, and grants the following total permanent bonuses (including any missing
+                    <a href="/items/forest_elixir">Forest Elixir</a> bonuses, unless the player has already consumed
+                    a <a href="/items/mixture">Mixture</a>):
+                </p>
+
+                <table class="drops-table">
+                    <tr>
+                        <td><img src="/assets/images/misc/extra_health.svg" alt="Extra Health" class="extra-health">
+                            Extra Health
+                        </td>
+                        <td>+10 Health total (+5 <img src="/assets/images/misc/heart.svg" alt="Heart" class="heart-icon">)</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="/assets/images/misc/mining_speed.svg" alt="Mining Speed" class="mining-speed">
+                            Mining Speed
+                        </td>
+                        <td>+10%</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="/assets/images/misc/block_reach.svg" alt="Block Reach" class="block-reach">
+                            Block Reach
+                        </td>
+                        <td>+1 Block</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="/assets/images/misc/entity_reach.svg" alt="Entity Reach" class="entity-reach">
+                            Entity Reach
+                        </td>
+                        <td>+1 Block</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="/assets/images/misc/fall_distance.svg" alt="Fall Distance" class="fall-distance">
+                            Safe Fall Distance
+                        </td>
+                        <td>+2.5 Blocks</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="/assets/images/misc/negative_effect.svg" alt="Negative Effect" class="negative-effect">
+                            Negative Effects
+                        </td>
+                        <td>Removed</td>
+                    </tr>
+                </table>
+
+                <hr>
+
+                <h2>Persistence &amp; Progression</h2>
+
+                <p>
+                    All bonuses granted by the Mountain Elixir are permanent and persist after death.
+                    Drinking a Mountain Elixir grants the <i>"Peak Resilience"</i> advancement.
+                </p>
+
+                <p>
+                    Mountain Elixir is required as the central ingredient to craft
+                    <a href="/items/mixture">Mixture</a>, which upgrades and replaces the previous tier bonuses
+                    with the final mythical set.
+                </p>
+
+                <hr>
+
+                <h2>Usage</h2>
+
+                <p>
+                    Consuming a Mountain Elixir takes 1.6 seconds, plays the elixir awakening sound
+                    (<span class="tag-badge">earthify:item.elixir.drink</span>), and leaves behind an empty Glass Bottle.
+                </p>
+            </div>
+
+            <aside class="infobox">
+                <div class="ibox-title">Mountain Elixir</div>
+
+                <div class="img">
+                    <img src="/assets/images/items/mountain_elixir.svg" alt="Mountain Elixir"/>
+                </div>
+
+                <table>
+                    <tr>
+                        <td>Type</td>
+                        <td>Consumable</td>
+                    </tr>
+
+                    <tr>
+                        <td>Rarity</td>
+                        <td>
+                            <span style="color: #fae199"><b>Legendary</b></span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>First appearance</td>
+                        <td><a href="/versions#1.3.0">1.3.0</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Stackable</td>
+                        <td>1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nutrition</td>
+                        <td>12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Saturation</td>
+                        <td>0.8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Consume Time</td>
+                        <td>1.6 Seconds</td>
+                    </tr>
+
+                    <tr>
+                        <td>Use Animation</td>
+                        <td>Drink</td>
+                    </tr>
+
+                    <tr>
+                        <td>Special Effect</td>
+                        <td>Permanent Attribute Bonuses</td>
+                    </tr>
+                </table>
+            </aside>
+        </div>
+    </main>
+</div>
+
+<script src="/assets/js/back_to_top.js"></script>
+<script src="/assets/js/timer.js"></script>
+<script src="/assets/js/search.js"></script>
+<script src="/assets/js/404.js"></script>
+<script src="/assets/js/recipe.js"></script>
+
+<button id="backToTop" aria-label="Back to top"></button>
+<div id="item-tooltip"></div>
+</body>
+</html>

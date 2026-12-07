@@ -26,10 +26,27 @@ const pages = [
     { title: "Owl", url: "mobs/owl", category: "Mob", icon: "assets/images/spawn_eggs/owl.svg" },
     { title: "Rosewood Grove", url: "biomes/rosewood_grove", category: "Biome", icon: "assets/images/biomes/rosewood_grove.svg" },
     { title: "Grain Fields", url: "biomes/grain_fields", category: "Biome", icon: "assets/images/biomes/grain_fields.svg" },
-    { title: "Small Stable", url: "structures/small_stable", category: "Structure" },
+    { title: "Fir Highlands", url: "biomes/fir_highlands", category: "Biome", icon: "assets/images/biomes/fir_highlands.svg" },
+    { title: "River Meadow", url: "biomes/river_meadow", category: "Biome", icon: "assets/images/biomes/river_meadow.svg" },
+    { title: "Small Stable", url: "structures/small_stable", category: "Structure", icon: "assets/images/structures/small_stable.svg" },
+    { title: "Forest Apiary", url: "structures/forest_apiary", category: "Structure", icon: "assets/images/structures/forest_apiary.svg" },
+    { title: "Bear Den", url: "structures/bear_den", category: "Structure", icon: "assets/images/structures/bear_den.svg" },
+    { title: "River Hut", url: "structures/river_hut", category: "Structure", icon: "assets/images/structures/river_hut.svg" },
     { title: "Bestiary", url: "items/bestiary", category: "Item", rarity: "unique", icon: "assets/images/items/bestiary.svg" },
+    { title: "Fir Oil", url: "items/fir_oil", category: "Item", rarity: "unique", icon: "assets/images/items/fir_oil.svg" },
+    { title: "Rosewood Oil", url: "items/rosewood_oil", category: "Item", rarity: "legendary", icon: "assets/images/items/rosewood_oil.svg" },
+    { title: "Forest Elixir", url: "items/forest_elixir", category: "Item", rarity: "unique", icon: "assets/images/items/forest_elixir.svg" },
+    { title: "Mountain Elixir", url: "items/mountain_elixir", category: "Item", rarity: "legendary", icon: "assets/images/items/mountain_elixir.svg" },
     { title: "Mixture", url: "items/mixture", category: "Item", rarity: "mythical", icon: "assets/images/items/mixture.svg" },
-    { title: "Extractor", url: "blocks/extractor", category: "Block", rarity: "legendary", icon: "assets/images/blocks/extractor.svg" }
+    { title: "Survivor's Medallion", url: "items/survivor_medallion", category: "Item", rarity: "mythical", icon: "assets/images/items/survivor_medallion.svg" },
+    { title: "Rice Bowl", url: "items/rice_bowl", category: "Item", icon: "assets/images/items/rice_bowl.svg" },
+    { title: "Duck Rice Bowl", url: "items/duck_rice_bowl", category: "Item", icon: "assets/images/items/duck_rice_bowl.svg" },
+    { title: "Hunter's Stew", url: "items/hunter_stew", category: "Item", icon: "assets/images/items/hunter_stew.svg" },
+    { title: "Berry Jam", url: "items/berry_jam", category: "Item", icon: "assets/images/items/berry_jam.svg" },
+    { title: "Berry Pie", url: "items/berry_pie", category: "Item", icon: "assets/images/items/berry_pie.svg" },
+    { title: "Mahonia Tea", url: "items/mahonia_tea", category: "Item", rarity: "legendary", icon: "assets/images/items/mahonia_tea.svg" },
+    { title: "Extractor", url: "blocks/extractor", category: "Block", rarity: "legendary", icon: "assets/images/blocks/extractor.svg" },
+    { title: "Feeding Trough", url: "blocks/feeding_trough", category: "Block", icon: "assets/images/blocks/feeding_trough.svg" }
 ];
 
 const ROOT = location.pathname.startsWith("/EarthifyWiki/")
