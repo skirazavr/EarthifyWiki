@@ -1,0 +1,429 @@
+@font-face {
+    font-family: 'SF Mono';
+    src: url('/assets/fonts/sf-mono-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SF Mono';
+    src: url('/assets/fonts/sf-mono-medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SF Mono';
+    src: url('/assets/fonts/sf-mono-semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('/assets/fonts/jetbrains.woff2') format('woff2');
+    font-display: swap;
+}
+
+:root {
+    --font-console: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-macos-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+
+    --mac-bg: rgba(24, 24, 27, 0.9);
+    --mac-titlebar: linear-gradient(180deg, rgba(56, 56, 61, 0.96) 0%, rgba(42, 42, 46, 0.96) 100%);
+    --mac-border: rgba(255, 255, 255, 0.14);
+    --mac-divider: rgba(0, 0, 0, 0.55);
+    --mac-title: rgba(235, 235, 245, 0.82);
+    --mac-text: #f2f2f7;
+    --mac-btn-bg: rgba(255, 255, 255, 0.08);
+    --mac-btn-border: rgba(255, 255, 255, 0.14);
+    --mac-btn-hover: rgba(255, 255, 255, 0.16);
+}
+
+/* Inline code — clean SF Mono chip */
+:not(pre) > code {
+    font-family: var(--font-console);
+    font-size: 0.86em;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-main);
+    background: var(--bg-slot);
+    padding: 2px 7px;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    overflow-wrap: break-word;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+/* ==========================================================================
+   macOS Terminal Window (.code-block)
+   ========================================================================== */
+.code-block {
+    position: relative;
+    isolation: isolate;
+    margin: 24px 0;
+    overflow: hidden;
+    color: var(--mac-text);
+    background: var(--mac-bg);
+    backdrop-filter: blur(22px) saturate(160%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    border: 1px solid var(--mac-border);
+    border-radius: 12px;
+    box-shadow:
+            0 20px 44px -14px rgba(0, 0, 0, 0.65),
+            0 0 0 0.5px rgba(0, 0, 0, 0.7),
+            inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.code-block + p {
+    margin-top: 24px;
+}
+
+/* macOS Titlebar with Traffic-Light Controls & Centered Window Title */
+.code-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0 78px;
+    margin: 0;
+    background: var(--mac-titlebar);
+    border-bottom: 1px solid var(--mac-divider);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    font-family: var(--font-macos-ui);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    color: var(--mac-title);
+    user-select: none;
+}
+
+/* Authentic macOS Traffic-Light Buttons (Close, Minimize, Zoom) */
+.code-header::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ff5f56;
+    box-shadow:
+            inset 0 0 0 0.5px rgba(0, 0, 0, 0.24),
+            20px 0 0 #ffbd2e,
+            20px 0 0 0.5px rgba(0, 0, 0, 0.18),
+            40px 0 0 #27c93f,
+            40px 0 0 0.5px rgba(0, 0, 0, 0.18);
+    pointer-events: none;
+}
+
+.code-header > span,
+.code-header > div:first-child {
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--mac-title);
+}
+
+/* Terminal Body */
+.code-block pre {
+    margin: 0;
+    padding: 16px 20px 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: transparent;
+    tab-size: 4;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.code-block code {
+    display: block;
+    font-family: var(--font-console);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.66;
+    color: var(--mac-text);
+    white-space: pre;
+    overflow-wrap: normal;
+    word-break: normal;
+    -webkit-font-smoothing: antialiased;
+}
+
+.code-block pre::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.code-block pre::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.code-block pre::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+}
+
+.code-block pre::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.34);
+}
+
+/* macOS Toolbar Icon Copy Button (SF Symbols: doc.on.doc -> checkmark) */
+.copy-btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    font-size: 0;
+    line-height: 0;
+    color: var(--mac-title);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.22s cubic-bezier(0.25, 1, 0.5, 1),
+                color 0.22s cubic-bezier(0.25, 1, 0.5, 1),
+                border-color 0.22s cubic-bezier(0.25, 1, 0.5, 1),
+                transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.copy-btn::before,
+.copy-btn::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: currentColor;
+    -webkit-mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    transition: opacity 0.22s cubic-bezier(0.25, 1, 0.5, 1),
+                transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* SF Symbols-style Copy (doc.on.doc) */
+.copy-btn::before {
+    opacity: 0.85;
+    transform: scale(1);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='7' width='9.5' height='10.5' rx='2.2'/%3E%3Cpath d='M13 7V4.7A2.2 2.2 0 0 0 10.8 2.5H5.7A2.2 2.2 0 0 0 3.5 4.7v6.6A2.2 2.2 0 0 0 5.7 13.5H7'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='7' width='9.5' height='10.5' rx='2.2'/%3E%3Cpath d='M13 7V4.7A2.2 2.2 0 0 0 10.8 2.5H5.7A2.2 2.2 0 0 0 3.5 4.7v6.6A2.2 2.2 0 0 0 5.7 13.5H7'/%3E%3C/svg%3E");
+}
+
+/* SF Symbols-style Checkmark */
+.copy-btn::after {
+    opacity: 0;
+    transform: scale(0.55);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4.5 10.5 8.5 14.5 15.8 6'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4.5 10.5 8.5 14.5 15.8 6'/%3E%3C/svg%3E");
+}
+
+.copy-btn:hover {
+    color: #ffffff;
+    background: var(--mac-btn-bg);
+    border-color: var(--mac-btn-border);
+}
+
+.copy-btn:hover::before {
+    opacity: 1;
+}
+
+.copy-btn:active {
+    transform: translateY(-50%) scale(0.92);
+}
+
+.copy-btn:focus-visible {
+    outline: 2px solid #0a84ff;
+    outline-offset: 2px;
+}
+
+.copy-btn.copied {
+    color: #30d158;
+    background: rgba(48, 209, 88, 0.16);
+    border-color: rgba(48, 209, 88, 0.34);
+}
+
+.copy-btn.copied::before {
+    opacity: 0;
+    transform: scale(0.55);
+}
+
+.copy-btn.copied::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.code-block:not(:has(.code-header)) .copy-btn {
+    top: 10px;
+    transform: none;
+}
+
+.code-block:not(:has(.code-header)) .copy-btn:active {
+    transform: scale(0.95);
+}
+
+/* Xcode Dark / macOS Console Syntax Palette (Manual + PrismJS tokens) */
+.code-keyword, .token.keyword { color: #fc5fa3; font-weight: 500; }
+.code-annotation, .token.annotation, .token.attr-name { color: #fd8f3f; }
+.code-type, .token.class-name, .token.builtin { color: #5dd8ff; }
+.code-method, .token.function { color: #67b7a4; }
+.code-string, .token.string, .token.char { color: #fc6a5d; }
+.code-number, .token.number, .token.boolean { color: #d0bf69; }
+.code-constant, .token.constant, .token.property { color: #a167e6; }
+.code-variable, .token.operator, .token.punctuation { color: #f2f2f7; }
+.code-package, .token.comment, .token.prolog { color: #7f8c98; font-style: italic; }
+
+h2 + .code-block {
+    margin-top: 18px;
+}
+
+.code-block pre ::selection {
+    color: #ffffff;
+    background: rgba(10, 132, 255, 0.45);
+}
+
+/* ==========================================================================
+   Light Theme — Authentic macOS Light Terminal Window
+   ========================================================================== */
+html.light .code-block,
+body.light .code-block {
+    background: rgba(255, 255, 255, 0.92);
+    color: #1d1d1f;
+    border-color: rgba(0, 0, 0, 0.14);
+    box-shadow:
+            0 16px 36px -14px rgba(0, 0, 0, 0.18),
+            0 0 0 0.5px rgba(0, 0, 0, 0.08),
+            inset 0 1px 0 #ffffff;
+}
+
+html.light .code-header,
+body.light .code-header {
+    background: linear-gradient(180deg, #f3f3f4 0%, #e4e4e7 100%);
+    border-bottom-color: rgba(0, 0, 0, 0.12);
+    color: #3a3a3c;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+html.light .code-header > span,
+body.light .code-header > span,
+html.light .code-header > div:first-child,
+body.light .code-header > div:first-child {
+    color: #3a3a3c;
+}
+
+html.light .code-block code,
+body.light .code-block code {
+    color: #1d1d1f;
+}
+
+html.light .code-block pre::-webkit-scrollbar-thumb,
+body.light .code-block pre::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.18);
+}
+
+html.light .code-block pre::-webkit-scrollbar-thumb:hover,
+body.light .code-block pre::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.34);
+}
+
+html.light .copy-btn,
+body.light .copy-btn {
+    color: #48484a;
+    background: transparent;
+    border-color: transparent;
+}
+
+html.light .copy-btn:hover,
+body.light .copy-btn:hover {
+    color: #1d1d1f;
+    background: rgba(0, 0, 0, 0.06);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light .copy-btn.copied,
+body.light .copy-btn.copied {
+    color: #1e9e3e;
+    background: rgba(40, 205, 65, 0.14);
+    border-color: rgba(40, 205, 65, 0.34);
+}
+
+/* Xcode Light Syntax Palette (Manual + PrismJS tokens) */
+html.light .code-keyword, body.light .code-keyword, html.light .token.keyword, body.light .token.keyword { color: #ad3da4; }
+html.light .code-annotation, body.light .code-annotation, html.light .token.annotation, body.light .token.attr-name { color: #804fb8; }
+html.light .code-type, body.light .code-type, html.light .token.class-name, body.light .token.builtin { color: #0b4f79; }
+html.light .code-method, body.light .code-method, html.light .token.function, body.light .token.function { color: #326d74; }
+html.light .code-string, body.light .code-string, html.light .token.string, body.light .token.char { color: #d12f1b; }
+html.light .code-number, body.light .code-number, html.light .token.number, body.light .token.boolean { color: #272ad8; }
+html.light .code-constant, body.light .code-constant, html.light .token.constant, body.light .token.property { color: #6c36a9; }
+html.light .code-variable, body.light .code-variable, html.light .token.operator, body.light .token.punctuation { color: #1d1d1f; }
+html.light .code-package, body.light .code-package, html.light .token.comment, body.light .token.comment { color: #707f8c; }
+
+@media (max-width: 900px) {
+    .code-block {
+        margin: 18px 0;
+        border-radius: 10px;
+    }
+
+    .code-header {
+        min-height: 34px;
+        padding: 0 68px;
+        font-size: 11.5px;
+    }
+
+    .code-header::before {
+        left: 11px;
+        width: 10px;
+        height: 10px;
+        box-shadow:
+                inset 0 0 0 0.5px rgba(0, 0, 0, 0.24),
+                17px 0 0 #ffbd2e,
+                17px 0 0 0.5px rgba(0, 0, 0, 0.18),
+                34px 0 0 #27c93f,
+                34px 0 0 0.5px rgba(0, 0, 0, 0.18);
+    }
+
+    .code-block pre {
+        padding: 14px 16px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .code-block code {
+        font-size: 12px;
+        line-height: 1.64;
+    }
+
+    .copy-btn {
+        right: 6px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .copy-btn::before,
+    .copy-btn::after {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .copy-btn {
+        transition: none;
+    }
+}

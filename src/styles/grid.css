@@ -1,0 +1,325 @@
+/* ==========================================================================
+   macOS Category Filter Bar (/mobs, /items)
+   ========================================================================== */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0 4px;
+}
+
+.filter-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    background: var(--bg-slot);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    font-family: var(--font-ui);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-body);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background-color 0.2s cubic-bezier(0.25, 1, 0.5, 1),
+                color 0.2s cubic-bezier(0.25, 1, 0.5, 1),
+                border-color 0.2s cubic-bezier(0.25, 1, 0.5, 1),
+                transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.filter-chip:hover {
+    color: var(--text-main);
+    background: rgba(255, 255, 255, 0.07);
+}
+
+html.light .filter-chip:hover,
+body.light .filter-chip:hover {
+    background: rgba(15, 23, 42, 0.06);
+}
+
+.filter-chip:active {
+    transform: scale(0.96);
+}
+
+.filter-chip.active {
+    color: var(--text-main);
+    font-weight: 600;
+    background: var(--accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.filter-count {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding: 1px 6px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+html.light .filter-count,
+body.light .filter-count {
+    background: rgba(15, 23, 42, 0.06);
+}
+
+.filter-chip.active .filter-count {
+    color: var(--text-main);
+    background: color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+.filter-empty {
+    padding: 28px 0;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.category-section + .category-section {
+    margin-top: 28px;
+}
+
+.category-section .grid > div {
+    display: flex;
+}
+
+/* ==========================================================================
+   Wiki Category Grid — Floating-Icon Glass Cards (Uniform Border & Seamless Hover)
+   ========================================================================== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(154px, 1fr));
+    gap: 14px;
+    width: 100%;
+    margin: 20px 0 0;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 11px;
+    text-decoration: none !important;
+    color: var(--text-main);
+    padding: 18px 12px 15px;
+    box-sizing: border-box;
+    text-align: center;
+    cursor: pointer;
+    background: var(--bg-panel-alt);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 22px -12px rgba(0, 0, 0, 0.44);
+    will-change: transform;
+    transition: background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover {
+    background: var(--bg-btn-hover);
+    border-color: color-mix(in srgb, var(--accent) 65%, var(--border-strong));
+    transform: translateY(-4px);
+    box-shadow:
+            0 16px 32px -12px rgba(0, 0, 0, 0.56),
+            0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.card:active {
+    transform: translateY(-1px) scale(0.985);
+    box-shadow:
+            0 8px 18px -10px rgba(0, 0, 0, 0.48),
+            0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+/* Floating Pixel-Art Sprite (No Box) */
+.card img {
+    display: block;
+    width: 68px;
+    height: 68px;
+    padding: 0;
+    box-sizing: border-box;
+    object-fit: contain;
+    image-rendering: pixelated;
+    margin: 0;
+    background: transparent;
+    border: none;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.36));
+    flex-shrink: 0;
+    will-change: transform;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                filter 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover img {
+    transform: translateY(-4px) scale(1.1);
+    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.45));
+}
+
+.card:active img {
+    transform: translateY(-2px) scale(1.04);
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    width: 100%;
+    margin: 0;
+    padding: 0 2px;
+    box-sizing: border-box;
+    font-family: var(--font-display, 'Minecraft', sans-serif);
+    font-size: 11.5px;
+    line-height: 1.42;
+    letter-spacing: 0.02em;
+    color: var(--text-main);
+    text-decoration: none !important;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    transition: color 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover .name {
+    color: var(--link);
+}
+
+.grid + h2 {
+    margin-top: 32px;
+}
+
+.card,
+.card:focus,
+.card:focus-visible,
+.card:visited {
+    text-decoration: none !important;
+}
+
+.card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Broken Card Link — Red Glow & Blocked Interaction */
+.card.broken-link,
+.card.broken-link:hover,
+.card.broken-link:active {
+    background: rgba(239, 68, 68, 0.1) !important;
+    border-color: rgba(239, 68, 68, 0.72) !important;
+    box-shadow:
+            0 0 0 1px rgba(239, 68, 68, 0.32),
+            0 0 20px -4px rgba(239, 68, 68, 0.5) !important;
+    transform: none !important;
+    text-decoration: none !important;
+    cursor: not-allowed !important;
+}
+
+.card.broken-link .name,
+.card.broken-link:hover .name {
+    color: #f87171 !important;
+    text-decoration: line-through !important;
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.55) !important;
+}
+
+.card.broken-link img,
+.card.broken-link:hover img {
+    transform: none !important;
+    opacity: 0.65;
+    filter: grayscale(0.35) drop-shadow(0 0 8px rgba(239, 68, 68, 0.4));
+}
+
+html.light .card.broken-link .name,
+body.light .card.broken-link .name {
+    color: #dc2626 !important;
+}
+
+/* Light Theme */
+html.light .card,
+body.light .card {
+    box-shadow: 0 6px 18px -10px rgba(15, 23, 42, 0.14);
+}
+
+html.light .card:hover,
+body.light .card:hover {
+    box-shadow:
+            0 14px 26px -10px rgba(15, 23, 42, 0.2),
+            0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+html.light .card img,
+body.light .card img {
+    filter: drop-shadow(0 5px 8px rgba(15, 23, 42, 0.16));
+}
+
+html.light .card:hover img,
+body.light .card:hover img {
+    filter: drop-shadow(0 10px 12px rgba(15, 23, 42, 0.22));
+}
+
+/* ==========================================================================
+   ACCESSIBILITY & RESPONSIVE
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .card img,
+    .name {
+        transition: none !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card {
+        gap: 8px;
+        padding: 13px 8px 11px;
+        border-radius: 13px;
+    }
+
+    .card img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .card .name {
+        font-size: 10px;
+        line-height: 1.36;
+    }
+}
+
+@media (max-width: 420px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .card .name {
+        font-size: 10.5px;
+    }
+}

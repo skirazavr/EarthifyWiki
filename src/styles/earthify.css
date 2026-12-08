@@ -1,0 +1,1581 @@
+@font-face {
+    font-family: 'Minecraft';
+    src: url('/assets/fonts/minecraft.woff2') format('woff2');
+    font-display: swap;
+}
+
+/* ==========================================================================
+   1. TRANSLUCENT FROSTED GLASS THEMES (CALM, REFINED — NO EXCESSIVE NEON)
+   ========================================================================== */
+:root {
+    --title-logo: url("/assets/images/title-logo.png");
+    --wiki-logo: url("/assets/images/earthify-wiki.png");
+    --font-display: 'Minecraft', sans-serif;
+    --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', system-ui, sans-serif;
+
+    /* Obsidian Emerald Glass */
+    --bg-base: #0b1015;
+    --bg-header: rgba(13, 19, 26, 0.78);
+    --bg-panel: rgba(18, 25, 34, 0.72);
+    --bg-panel-solid: #131a23;
+    --bg-panel-alt: rgba(22, 31, 42, 0.68);
+    --bg-dropdown: rgba(16, 23, 32, 0.86);
+    --bg-slot: rgba(8, 13, 19, 0.42);
+    --bg-btn: rgba(28, 40, 54, 0.72);
+    --bg-btn-hover: rgba(36, 51, 68, 0.86);
+
+    --border: rgba(148, 163, 184, 0.14);
+    --border-strong: rgba(148, 163, 184, 0.24);
+    --top-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+    --accent: #2ea043;
+    --accent-2: #238636;
+    --accent-hi: #4ac26b;
+    --accent-deep: #1b6b2b;
+    --accent-soft: rgba(46, 160, 67, 0.15);
+    --glow-1: rgba(46, 160, 67, 0.09);
+    --glow-2: rgba(100, 140, 175, 0.07);
+
+    --text-main: #f1f5f9;
+    --text-body: #cbd5e1;
+    --text-muted: #8b9bb0;
+    --link: #56c271;
+    --link-hover: #82dba0;
+
+    --rarity-common: #f8fafc;
+    --rarity-legendary: #f2cf5b;
+    --rarity-mythical: #8aa4e6;
+    --rarity-unique: #e6925c;
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --shadow-card: 0 18px 44px -18px rgba(0, 0, 0, 0.55);
+    --mc-lip: inset 0 -3px 0 rgba(0, 0, 0, 0.26);
+    --ease-mac: cubic-bezier(0.25, 1, 0.5, 1);
+    --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Light Theme — Crisp Frosted Daylight */
+html.light,
+body.light {
+    --bg-base: #eaf2ec;
+    --bg-header: rgba(255, 255, 255, 0.78);
+    --bg-panel: rgba(255, 255, 255, 0.74);
+    --bg-panel-solid: #ffffff;
+    --bg-panel-alt: rgba(245, 250, 246, 0.78);
+    --bg-dropdown: rgba(255, 255, 255, 0.88);
+    --bg-slot: rgba(15, 23, 42, 0.05);
+    --bg-btn: rgba(255, 255, 255, 0.82);
+    --bg-btn-hover: rgba(235, 245, 238, 0.96);
+
+    --border: rgba(15, 23, 42, 0.09);
+    --border-strong: rgba(15, 23, 42, 0.16);
+    --top-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+    --accent: #1f883d;
+    --accent-2: #1a7234;
+    --accent-hi: #2da44e;
+    --accent-deep: #155c2a;
+    --accent-soft: rgba(31, 136, 61, 0.11);
+    --glow-1: rgba(31, 136, 61, 0.08);
+    --glow-2: rgba(56, 139, 178, 0.06);
+
+    --text-main: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --link: #1a7234;
+    --link-hover: #14532d;
+
+    --rarity-common: #0f172a;
+    --rarity-legendary: #b45309;
+    --rarity-mythical: #4338ca;
+    --rarity-unique: #c2410c;
+
+    --shadow-card: 0 16px 38px -16px rgba(15, 23, 42, 0.14);
+}
+
+/* Winter Theme — Authentic Minecraft Winter (Frost, Snow & Icicles) */
+html.winter,
+body.winter {
+    --title-logo: url("/assets/images/title-logo-winter.png");
+    --wiki-logo: url("/assets/images/earthify-wiki-winter.png");
+    --bg-base: #08121e;
+    --bg-header: rgba(11, 24, 40, 0.78);
+    --bg-panel: rgba(14, 30, 48, 0.72);
+    --bg-panel-solid: #0f2136;
+    --bg-panel-alt: rgba(18, 38, 60, 0.7);
+    --bg-dropdown: rgba(12, 27, 45, 0.86);
+    --bg-slot: rgba(6, 16, 28, 0.44);
+    --bg-btn: rgba(22, 46, 72, 0.74);
+    --bg-btn-hover: rgba(30, 62, 96, 0.88);
+
+    --border: rgba(186, 230, 253, 0.18);
+    --border-strong: rgba(186, 230, 253, 0.3);
+    --top-sheen: inset 0 1px 0 rgba(240, 249, 255, 0.25);
+
+    --accent: #3a9ad5;
+    --accent-2: #247cb3;
+    --accent-hi: #7bc4eb;
+    --accent-deep: #1a5f8a;
+    --accent-soft: rgba(58, 154, 213, 0.16);
+    --glow-1: rgba(58, 154, 213, 0.12);
+    --glow-2: rgba(148, 197, 224, 0.08);
+
+    --text-main: #f0f7fc;
+    --text-body: #c9dfef;
+    --text-muted: #84a8c4;
+    --link: #7bc4eb;
+    --link-hover: #bae0f5;
+}
+
+body.winter {
+    background-image:
+            radial-gradient(960px ellipse at 18% -6%, rgba(58, 154, 213, 0.16), transparent 58%),
+            radial-gradient(960px ellipse at 50% 106%, rgba(186, 230, 253, 0.12), transparent 52%),
+            linear-gradient(180deg, #06101b 0%, #0a192b 50%, #10243a 100%);
+}
+
+/* Multi-layer pixel snowbanks along the bottom edge of the viewport */
+body.winter::after {
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 56px;
+    pointer-events: none;
+    z-index: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 32' preserveAspectRatio='none' shape-rendering='crispEdges'%3E%3Cpath d='M0 16h12v-4h16V9h20v4h14v5h18v-6h20V8h18v5h16v3h14v-3h12v19H0z' fill='%237dd3fc' fill-opacity='0.14'/%3E%3Cpath d='M0 20h18v-4h22v2h18v-5h24v4h20v-3h22v4h18v-2h18v16H0z' fill='%23bae6fd' fill-opacity='0.2'/%3E%3Cpath d='M0 24h24v-3h26v2h22v-4h28v3h24v-2h20v2h16v10H0z' fill='%23f0f9ff' fill-opacity='0.28'/%3E%3C/svg%3E") bottom center / 480px 56px repeat-x;
+}
+
+/* Continuous smooth snow rim & icicles under the sticky header */
+html.winter .header::after,
+body.winter .header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 20px;
+    pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 22' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V5C228 5 224 14 221 14C218 14 214 6 202 6C190 6 186 19 183 19C180 19 176 6 164 6C150 6 146 12 143 12C140 12 136 5 122 5C110 5 106 16 103 16C100 16 96 6 82 6C68 6 64 21 61 21C58 21 54 6 40 6C28 6 24 13 21 13C18 13 14 5 0 5Z' fill='%23bae6fd' fill-opacity='0.52'/%3E%3Cpath d='M0 0H240V4C224 7 206 3 188 5C170 7 152 3 132 5C112 7 94 3 74 5C54 7 36 3 18 5C10 6 5 4 0 4Z' fill='%23f0f9ff' fill-opacity='0.88'/%3E%3C/svg%3E") top left / 240px 20px repeat-x;
+}
+
+/* Smooth continuous snowdrift blanket along the top edge of .main & .infobox */
+html.winter .main:not(.error-main)::after,
+body.winter .main:not(.error-main)::after,
+html.winter .infobox::after,
+body.winter .infobox::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 14px;
+    border-radius: 16px 16px 0 0;
+    pointer-events: none;
+    z-index: 3;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 15' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V8C222 13 204 14 186 9C168 5 148 14 126 12C104 10 86 5 64 10C42 15 20 12 0 8Z' fill='%23bae6fd' fill-opacity='0.38'/%3E%3Cpath d='M0 0H240V6C222 11 204 11 186 7C168 3 148 11 126 9C104 7 86 3 64 8C42 12 20 9 0 6Z' fill='%23f8fdff' fill-opacity='0.88'/%3E%3C/svg%3E") top left / 240px 14px repeat-x;
+}
+
+/* Winter Light — Sunlit Frosted Ice */
+html.light.winter,
+body.light.winter {
+    --bg-base: #dcecf8;
+    --bg-header: rgba(246, 251, 255, 0.8);
+    --bg-panel: rgba(248, 252, 255, 0.76);
+    --bg-panel-solid: #ffffff;
+    --bg-panel-alt: rgba(238, 248, 255, 0.8);
+    --bg-dropdown: rgba(248, 252, 255, 0.9);
+    --bg-slot: rgba(14, 116, 184, 0.06);
+    --bg-btn: rgba(236, 247, 255, 0.84);
+    --bg-btn-hover: rgba(218, 238, 252, 0.96);
+
+    --border: rgba(14, 116, 184, 0.15);
+    --border-strong: rgba(14, 116, 184, 0.25);
+    --top-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.96);
+
+    --accent: #1d7db5;
+    --accent-2: #166594;
+    --accent-hi: #3a9ad5;
+    --accent-deep: #104d73;
+    --accent-soft: rgba(29, 125, 181, 0.13);
+    --glow-1: rgba(58, 154, 213, 0.1);
+    --glow-2: rgba(255, 255, 255, 0.5);
+
+    --text-main: #0f253a;
+    --text-body: #274763;
+    --text-muted: #557896;
+    --link: #166594;
+    --link-hover: #0e4669;
+}
+
+body.light.winter {
+    background-image:
+            radial-gradient(920px ellipse at 20% 0%, rgba(255, 255, 255, 0.75), transparent 55%),
+            linear-gradient(180deg, #cbe4f7 0%, #e4f2fc 52%, #f5faff 100%);
+}
+
+body.light.winter::after {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 32' preserveAspectRatio='none' shape-rendering='crispEdges'%3E%3Cpath d='M0 16h12v-4h16V9h20v4h14v5h18v-6h20V8h18v5h16v3h14v-3h12v19H0z' fill='%2338bdf8' fill-opacity='0.18'/%3E%3Cpath d='M0 20h18v-4h22v2h18v-5h24v4h20v-3h22v4h18v-2h18v16H0z' fill='%237dd3fc' fill-opacity='0.24'/%3E%3Cpath d='M0 24h24v-3h26v2h22v-4h28v3h24v-2h20v2h16v10H0z' fill='%23ffffff' fill-opacity='0.8'/%3E%3C/svg%3E") bottom center / 480px 56px repeat-x;
+}
+
+html.light.winter .header::after,
+body.light.winter .header::after {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 22' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V5C228 5 224 14 221 14C218 14 214 6 202 6C190 6 186 19 183 19C180 19 176 6 164 6C150 6 146 12 143 12C140 12 136 5 122 5C110 5 106 16 103 16C100 16 96 6 82 6C68 6 64 21 61 21C58 21 54 6 40 6C28 6 24 13 21 13C18 13 14 5 0 5Z' fill='%2338bdf8' fill-opacity='0.52'/%3E%3Cpath d='M0 0H240V4C224 7 206 3 188 5C170 7 152 3 132 5C112 7 94 3 74 5C54 7 36 3 18 5C10 6 5 4 0 4Z' fill='%23ffffff' fill-opacity='0.96'/%3E%3C/svg%3E") top left / 240px 20px repeat-x;
+}
+
+html.light.winter .main:not(.error-main)::after,
+body.light.winter .main:not(.error-main)::after,
+html.light.winter .infobox::after,
+body.light.winter .infobox::after {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 15' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V8C222 13 204 14 186 9C168 5 148 14 126 12C104 10 86 5 64 10C42 15 20 12 0 8Z' fill='%237dd3fc' fill-opacity='0.52'/%3E%3Cpath d='M0 0H240V6C222 11 204 11 186 7C168 3 148 11 126 9C104 7 86 3 64 8C42 12 20 9 0 6Z' fill='%23ffffff' fill-opacity='0.96'/%3E%3C/svg%3E") top left / 240px 14px repeat-x;
+}
+
+/* Christmas Theme — Warm Spruce, Berry & Gold */
+html.christmas,
+body.christmas {
+    --title-logo: url("/assets/images/title-logo-christmas.png");
+    --wiki-logo: url("/assets/images/earthify-wiki-christmas.png");
+    --bg-base: #150e10;
+    --bg-header: rgba(27, 17, 20, 0.78);
+    --bg-panel: rgba(34, 21, 25, 0.72);
+    --bg-panel-solid: #24171b;
+    --bg-panel-alt: rgba(42, 26, 31, 0.7);
+    --bg-dropdown: rgba(29, 18, 22, 0.88);
+    --bg-slot: rgba(16, 8, 11, 0.42);
+    --bg-btn: rgba(52, 31, 38, 0.74);
+    --bg-btn-hover: rgba(68, 40, 48, 0.88);
+
+    --accent: #c93b3b;
+    --accent-2: #a82b2b;
+    --accent-hi: #e06363;
+    --accent-deep: #851e1e;
+    --accent-soft: rgba(201, 59, 59, 0.16);
+    --glow-1: rgba(201, 59, 59, 0.1);
+    --glow-2: rgba(212, 162, 76, 0.08);
+
+    --link: #e5b85c;
+    --link-hover: #f2d28b;
+}
+
+html.light.christmas,
+body.light.christmas {
+    --bg-base: #f7ecee;
+    --bg-header: rgba(255, 250, 251, 0.8);
+    --bg-panel: rgba(255, 250, 251, 0.76);
+    --bg-panel-alt: rgba(251, 241, 243, 0.8);
+    --bg-dropdown: rgba(255, 250, 251, 0.9);
+    --bg-slot: rgba(185, 28, 28, 0.05);
+
+    --accent: #b82e2e;
+    --accent-2: #992222;
+    --accent-hi: #d64b4b;
+    --accent-deep: #7a1818;
+    --accent-soft: rgba(184, 46, 46, 0.11);
+    --glow-1: rgba(184, 46, 46, 0.08);
+    --glow-2: rgba(217, 148, 43, 0.07);
+
+    --link: #a32626;
+    --link-hover: #7a1818;
+}
+
+/* Spring Theme — Fresh Meadow & Soft Sakura */
+html.spring,
+body.spring {
+    --wiki-logo: url("/assets/images/earthify-wiki-spring.png");
+    --bg-base: #0b1410;
+    --bg-panel: rgba(16, 29, 24, 0.72);
+    --bg-panel-alt: rgba(20, 36, 30, 0.7);
+    --bg-dropdown: rgba(15, 27, 22, 0.88);
+
+    --accent: #3ea86b;
+    --accent-2: #2d8753;
+    --accent-hi: #66c78d;
+    --accent-deep: #21663e;
+    --accent-soft: rgba(62, 168, 107, 0.16);
+    --glow-1: rgba(62, 168, 107, 0.1);
+    --glow-2: rgba(217, 130, 166, 0.08);
+
+    --link: #5ec989;
+    --link-hover: #8be0ad;
+}
+
+html.light.spring,
+body.light.spring {
+    --bg-base: #eaf5ee;
+    --bg-panel: rgba(250, 255, 252, 0.76);
+    --bg-panel-alt: rgba(242, 251, 246, 0.8);
+    --bg-dropdown: rgba(250, 255, 252, 0.9);
+    --glow-1: rgba(45, 135, 83, 0.08);
+    --glow-2: rgba(204, 108, 148, 0.07);
+}
+
+html.theme-transitioning,
+html.theme-transitioning * {
+    transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease !important;
+}
+
+/* ==========================================================================
+   2. BASE, SUBTLE AMBIENT BACKDROP & TYPOGRAPHY
+   ========================================================================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    overflow-y: scroll;
+    background: var(--bg-base);
+    scrollbar-color: var(--border-strong) transparent;
+    scrollbar-width: thin;
+}
+
+body {
+    margin: 0;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-ui);
+    font-size: 15px;
+    line-height: 1.72;
+    color: var(--text-body);
+    background-color: var(--bg-base);
+    background-image:
+            radial-gradient(900px circle at 14% -6%, var(--glow-1), transparent 58%),
+            radial-gradient(840px circle at 86% 8%, var(--glow-2), transparent 58%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+h1, h2, h3, h4 {
+    margin: 0 0 14px;
+    color: var(--text-main);
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.36;
+    letter-spacing: 0.015em;
+    scroll-margin-top: 88px;
+}
+
+h1 {
+    font-size: 28px;
+    padding-bottom: 13px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+h2 {
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+h3 { font-size: 15px; margin-top: 20px; }
+h4 { font-size: 14px; margin-top: 16px; }
+
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 16px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+
+hr {
+    border: none;
+    height: 1px;
+    margin: 28px 0;
+    background: linear-gradient(90deg, transparent 0%, var(--border-strong) 25%, var(--border-strong) 75%, transparent 100%);
+}
+
+.heart-icon,
+.drops-table img.extra-health,
+.drops-table img.block-reach,
+.drops-table img.entity-reach,
+.drops-table img.mining-speed,
+.drops-table img.heart-icon,
+.drops-table img.negative-effect,
+.drops-table img.fall-distance {
+    width: 16px;
+    height: 16px;
+    vertical-align: -2px;
+    margin-right: 4px;
+    image-rendering: pixelated;
+}
+
+.rarity-common { color: var(--rarity-common); }
+.rarity-legendary { color: var(--rarity-legendary); }
+.rarity-mythical { color: var(--rarity-mythical); }
+.rarity-unique { color: var(--rarity-unique); }
+
+html.light span[style*="#fae199"], body.light span[style*="#fae199"] { color: var(--rarity-legendary) !important; }
+html.light span[style*="#7391c8"], body.light span[style*="#7391c8"] { color: var(--rarity-mythical) !important; }
+html.light span[style*="#d88a73"], body.light span[style*="#d88a73"] { color: var(--rarity-unique) !important; }
+
+/* ==========================================================================
+   3. FROSTED GLASS HEADER, SEARCH & THEME TOGGLE
+   ========================================================================== */
+.header {
+    position: sticky;
+    top: 0;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    gap: 16px;
+    background: color-mix(in srgb, var(--bg-panel-solid) 68%, transparent);
+    backdrop-filter: blur(28px) saturate(185%);
+    -webkit-backdrop-filter: blur(28px) saturate(185%);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow:
+            0 8px 24px -14px rgba(0, 0, 0, 0.42),
+            inset 0 -0.5px 0 rgba(0, 0, 0, 0.28);
+    z-index: 1001;
+}
+
+html.light .header,
+body.light .header {
+    background: rgba(255, 255, 255, 0.76);
+    box-shadow: 0 6px 20px -14px rgba(15, 23, 42, 0.14);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand a {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 6px;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.brand a:hover {
+    transform: translateY(-1px) scale(1.015);
+}
+
+.brand a::before {
+    content: "";
+    width: 38px;
+    height: 38px;
+    background: var(--title-logo) center/contain no-repeat;
+    image-rendering: pixelated;
+    flex-shrink: 0;
+}
+
+.brand a::after {
+    content: "";
+    width: 174px;
+    height: 30px;
+    margin-left: 10px;
+    background: var(--wiki-logo) center/100% 100% no-repeat;
+    image-rendering: pixelated;
+    flex-shrink: 0;
+}
+
+/* macOS Spotlight / Finder Search Bar */
+.search-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 448px;
+}
+
+.search-container::before {
+    content: "";
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    width: 17px;
+    height: 17px;
+    transform: translateY(-50%);
+    background: url("/assets/images/search-icon.svg") center/contain no-repeat;
+    image-rendering: pixelated;
+    opacity: 0.85;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.search-input {
+    width: 100%;
+    height: 38px;
+    padding: 0 14px 0 40px;
+    background: rgba(255, 255, 255, 0.065);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', var(--font-ui);
+    font-size: 13.5px;
+    outline: none;
+    box-shadow:
+            inset 0 1px 2px rgba(0, 0, 0, 0.24),
+            0 1px 0 rgba(255, 255, 255, 0.05);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+html.light .search-input,
+body.light .search-input {
+    background: rgba(15, 23, 42, 0.055);
+    border-color: rgba(15, 23, 42, 0.12);
+    box-shadow:
+            inset 0 1px 2px rgba(15, 23, 42, 0.08),
+            0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.search-input::placeholder {
+    color: var(--text-muted);
+}
+
+.search-input:focus {
+    border-color: color-mix(in srgb, var(--accent) 75%, transparent);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow:
+            0 0 0 3.5px var(--accent-soft),
+            inset 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+html.light .search-input:focus,
+body.light .search-input:focus {
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 0 0 3.5px var(--accent-soft);
+}
+
+.search-input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: url("/assets/images/close.svg") center/contain no-repeat;
+    image-rendering: pixelated;
+    opacity: 0.78;
+    cursor: pointer;
+    transition: opacity 0.14s ease;
+}
+
+.search-input::-webkit-search-cancel-button:hover {
+    opacity: 1;
+}
+
+/* macOS Spotlight Results Popover */
+.search-results {
+    position: fixed;
+    display: none;
+    max-height: 380px;
+    padding: 6px;
+    overflow-y: auto;
+    background: color-mix(in srgb, var(--bg-panel-solid) 64%, transparent);
+    backdrop-filter: blur(32px) saturate(190%);
+    -webkit-backdrop-filter: blur(32px) saturate(190%);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    box-shadow:
+            0 24px 56px -12px rgba(0, 0, 0, 0.6),
+            0 0 0 0.5px rgba(0, 0, 0, 0.45),
+            inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    z-index: 1015;
+}
+
+html.light .search-results,
+body.light .search-results {
+    background: rgba(255, 255, 255, 0.76);
+    box-shadow:
+            0 20px 46px -12px rgba(15, 23, 42, 0.2),
+            0 0 0 0.5px rgba(15, 23, 42, 0.08),
+            inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.search-item {
+    position: relative;
+    display: block;
+    padding: 9px 12px;
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', var(--font-ui);
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background 0.14s ease, box-shadow 0.14s ease;
+}
+
+.search-item + .search-item {
+    margin-top: 5px;
+}
+
+.search-item + .search-item::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: 10px;
+    right: 10px;
+    height: 1px;
+    background: var(--border);
+    pointer-events: none;
+    transition: opacity 0.14s ease;
+}
+
+.search-item:hover,
+.search-item.is-selected {
+    background: var(--accent-soft);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.search-item:hover::before,
+.search-item:hover + .search-item::before,
+.search-item.is-selected::before,
+.search-item.is-selected + .search-item::before {
+    opacity: 0;
+}
+
+.search-item small {
+    color: var(--text-muted);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.search-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-item-text {
+    flex: 1;
+}
+
+.search-item-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    object-fit: contain;
+    background: transparent;
+    border: none;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.28));
+    flex-shrink: 0;
+}
+
+/* Header Right Controls (Language Switcher + Theme Toggle) */
+.header-controls {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 38px;
+    padding: 0 11px;
+    color: var(--text-body);
+    background: rgba(255, 255, 255, 0.065);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.light .lang-toggle,
+body.light .lang-toggle {
+    background: rgba(15, 23, 42, 0.055);
+    border-color: rgba(15, 23, 42, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.lang-toggle:hover,
+.lang-toggle.open {
+    color: var(--text-main);
+    background: var(--bg-btn-hover);
+    border-color: color-mix(in srgb, var(--accent) 65%, var(--border-strong));
+    transform: translateY(-1px);
+}
+
+.lang-toggle:active {
+    transform: scale(0.95);
+}
+
+.lang-menu {
+    position: fixed;
+    min-width: 210px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    background: color-mix(in srgb, var(--bg-panel-solid) 68%, transparent);
+    backdrop-filter: blur(32px) saturate(190%);
+    -webkit-backdrop-filter: blur(32px) saturate(190%);
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+    box-shadow:
+            0 22px 48px -12px rgba(0, 0, 0, 0.58),
+            0 0 0 0.5px rgba(0, 0, 0, 0.45),
+            inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    z-index: 1020;
+}
+
+html.light .lang-menu,
+body.light .lang-menu {
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow:
+            0 18px 40px -12px rgba(15, 23, 42, 0.2),
+            0 0 0 0.5px rgba(15, 23, 42, 0.08),
+            inset 0 1px 0 #ffffff;
+}
+
+.lang-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 8px 11px;
+    text-align: left;
+    color: var(--text-body);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: var(--font-ui);
+    transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.lang-option:hover {
+    color: var(--text-main);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+html.light .lang-option:hover,
+body.light .lang-option:hover {
+    background: rgba(15, 23, 42, 0.06);
+}
+
+.lang-option.active {
+    color: var(--text-main);
+    background: var(--accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.lang-option-main {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.28;
+}
+
+.lang-option-main strong {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.lang-option-main small {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.lang-option-badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 2px 6px;
+    border-radius: 6px;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.07);
+}
+
+html.light .lang-option-badge,
+body.light .lang-option-badge {
+    background: rgba(15, 23, 42, 0.06);
+}
+
+.lang-option.active .lang-option-badge {
+    color: var(--text-main);
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* macOS Toolbar Squircle Theme Toggle */
+.theme-toggle {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.065);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.18s ease,
+                border-color 0.18s ease,
+                transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.light .theme-toggle,
+body.light .theme-toggle {
+    background: rgba(15, 23, 42, 0.055);
+    border-color: rgba(15, 23, 42, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.theme-toggle:hover {
+    background: var(--bg-btn-hover);
+    border-color: color-mix(in srgb, var(--accent) 65%, var(--border-strong));
+    transform: translateY(-1px);
+}
+
+.theme-toggle:active {
+    transform: scale(0.92);
+}
+
+.theme-toggle .theme-icon {
+    position: absolute;
+    display: inline-flex;
+    transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.theme-toggle .theme-icon svg {
+    display: block;
+    image-rendering: pixelated;
+}
+
+.theme-toggle .icon-moon { opacity: 1; transform: scale(1) rotate(0deg); }
+.theme-toggle .icon-sun { opacity: 0; transform: scale(0.5) rotate(-45deg); }
+
+html.light .theme-toggle .icon-moon,
+body.light .theme-toggle .icon-moon { opacity: 0; transform: scale(0.5) rotate(45deg); }
+
+html.light .theme-toggle .icon-sun,
+body.light .theme-toggle .icon-sun { opacity: 1; transform: scale(1) rotate(0deg); }
+
+/* ==========================================================================
+   4. LAYOUT, FLOATING BOTTOM GLASS DOCK & MAIN CONTENT
+   ========================================================================== */
+.wrapper {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    padding: 0 0 104px;
+}
+
+/* Floating Bottom macOS-Style Glass Dock (Theme Colors) */
+.sidebar {
+    position: fixed;
+    left: 50%;
+    bottom: 14px;
+    width: max-content;
+    max-width: calc(100vw - 28px);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 7px 10px;
+    background: color-mix(in srgb, var(--bg-panel-solid) 64%, transparent);
+    backdrop-filter: blur(28px) saturate(185%);
+    -webkit-backdrop-filter: blur(28px) saturate(185%);
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    box-shadow:
+            0 18px 42px -10px rgba(0, 0, 0, 0.56),
+            0 0 0 0.5px rgba(0, 0, 0, 0.42),
+            inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    overflow-x: auto;
+    scrollbar-width: none;
+    z-index: 1005;
+    will-change: transform, opacity;
+}
+
+html.light .sidebar,
+body.light .sidebar {
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow:
+            0 14px 34px -10px rgba(15, 23, 42, 0.2),
+            0 0 0 0.5px rgba(15, 23, 42, 0.08),
+            inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none;
+}
+
+.sidebar.dock-hidden {
+    transform: translateX(-50%) translateY(calc(100% + 28px)) scale(0.92);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.sidebar h3 {
+    display: none;
+}
+
+.sidebar a {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    font-family: var(--font-ui);
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--text-body);
+    text-decoration: none;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background-color 0.24s var(--ease-mac),
+                color 0.24s var(--ease-mac),
+                border-color 0.24s var(--ease-mac),
+                transform 0.26s var(--ease-spring);
+}
+
+/* Sliding macOS Glass Selection Tile inside the Dock (Persistent Spring Pill) */
+.dock-indicator {
+    position: absolute;
+    top: 7px;
+    left: 0;
+    height: calc(100% - 14px);
+    width: 0;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    pointer-events: none;
+    z-index: 0;
+    will-change: transform, width, opacity;
+}
+
+.dock-icon,
+.dock-label {
+    position: relative;
+    z-index: 1;
+}
+
+.dock-indicator.visible {
+    opacity: 1;
+}
+
+.dock-indicator.is-hovering {
+    background: color-mix(in srgb, var(--accent-soft) 72%, rgba(255, 255, 255, 0.08));
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.sidebar.has-indicator a:hover,
+.sidebar.has-indicator a.active,
+.sidebar.has-indicator a.active:hover {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+.sidebar a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.28));
+    flex-shrink: 0;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), filter 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: rgba(148, 163, 184, 0.14);
+    color: var(--text-main);
+}
+
+.sidebar a:hover img {
+    transform: translateY(-3px) scale(1.18);
+    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.36));
+}
+
+.sidebar a:active {
+    transform: scale(0.96);
+}
+
+.sidebar a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.sidebar a.active {
+    background: var(--accent-soft);
+    color: var(--text-main);
+    font-weight: 600;
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.sidebar a.active:hover {
+    background: var(--accent-soft);
+}
+
+/* macOS Dock Divider + Collapse Button */
+.dock-toggle {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-left: 10px;
+    padding: 0;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.18s ease, color 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dock-toggle::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 22px;
+    background: var(--border-strong);
+    pointer-events: none;
+}
+
+.dock-toggle:hover {
+    color: var(--text-main);
+    background: rgba(148, 163, 184, 0.16);
+    transform: translateY(1px);
+}
+
+.dock-toggle:active {
+    transform: scale(0.92);
+}
+
+/* Bottom Edge macOS Glass Tab */
+.dock-peek {
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    height: 34px;
+    padding: 0 18px 2px;
+    font-family: var(--font-display);
+    font-size: 11px;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    color: var(--text-body);
+    background: color-mix(in srgb, var(--bg-panel-solid) 66%, transparent);
+    backdrop-filter: blur(26px) saturate(180%);
+    -webkit-backdrop-filter: blur(26px) saturate(180%);
+    border: 1px solid var(--border-strong);
+    border-bottom: none;
+    border-radius: 14px 14px 0 0;
+    box-shadow:
+            0 -8px 22px -6px rgba(0, 0, 0, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    cursor: pointer;
+    z-index: 1004;
+}
+
+html.light .dock-peek,
+body.light .dock-peek {
+    background: rgba(255, 255, 255, 0.76);
+    box-shadow:
+            0 -6px 18px -6px rgba(15, 23, 42, 0.14),
+            inset 0 1px 0 #ffffff;
+}
+
+.dock-peek svg {
+    flex-shrink: 0;
+    color: var(--accent);
+    transition: transform 0.18s ease;
+}
+
+.dock-peek.visible {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dock-peek.visible:hover {
+    height: 38px;
+    color: var(--text-main);
+    background: var(--bg-panel-alt);
+    border-color: var(--accent);
+}
+
+.dock-peek.visible:hover svg {
+    transform: translateY(-1px);
+}
+
+.dock-peek.visible:active {
+    height: 34px;
+}
+
+/* Main Content macOS Frosted Window Sheet */
+.main {
+    position: relative;
+    isolation: isolate;
+    flex: 1;
+    min-width: 0;
+    width: calc(100% - 48px);
+    max-width: 1240px;
+    margin: 26px auto 0;
+    padding: 34px 38px 44px;
+    background: color-mix(in srgb, var(--bg-panel-solid) 68%, transparent);
+    backdrop-filter: blur(28px) saturate(175%);
+    -webkit-backdrop-filter: blur(28px) saturate(175%);
+    border: 1px solid var(--border-strong);
+    border-radius: 18px;
+    box-shadow:
+            0 22px 54px -16px rgba(0, 0, 0, 0.56),
+            0 0 0 0.5px rgba(0, 0, 0, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    will-change: opacity, transform;
+    transition: opacity 0.24s var(--ease-mac),
+                transform 0.32s var(--ease-spring);
+}
+
+html.light .main,
+body.light .main {
+    background: rgba(255, 255, 255, 0.74);
+    box-shadow:
+            0 18px 44px -16px rgba(15, 23, 42, 0.16),
+            0 0 0 0.5px rgba(15, 23, 42, 0.06),
+            inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.main.page-leaving,
+.main.page-entering {
+    opacity: 0;
+    transform: translateY(8px) scale(0.994);
+}
+
+.article {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.text {
+    flex: 1;
+    min-width: 0;
+}
+
+.main a:not(.card):not(.error-cta):not(.error-chip) {
+    color: var(--link);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.main a:not(.card):not(.error-cta):not(.error-chip):hover {
+    color: var(--link-hover);
+    border-bottom-color: var(--link-hover);
+}
+
+.broken-link {
+    color: #f87171 !important;
+    text-decoration: line-through !important;
+    border-bottom-color: rgba(239, 68, 68, 0.6) !important;
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.55) !important;
+    cursor: not-allowed !important;
+}
+
+.broken-link:hover {
+    color: #fca5a5 !important;
+    text-shadow: 0 0 14px rgba(239, 68, 68, 0.78) !important;
+}
+
+html.light .broken-link,
+body.light .broken-link {
+    color: #dc2626 !important;
+    text-shadow: 0 0 8px rgba(220, 38, 38, 0.35) !important;
+}
+
+/* ==========================================================================
+   5. TABLES, INFOBOX, BADGES & BACK-TO-TOP
+   ========================================================================== */
+.drops-table,
+.tags-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 14px 0 22px;
+    background: var(--bg-panel-alt);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.3), var(--top-sheen);
+}
+
+.drops-table {
+    max-width: 580px;
+    table-layout: fixed;
+}
+
+.drops-table td,
+.tags-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+    transition: background 0.14s ease;
+}
+
+.drops-table tr:last-child td,
+.tags-table tr:last-child td {
+    border-bottom: none;
+}
+
+.drops-table tr:nth-child(odd),
+.tags-table tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+html.light .drops-table tr:nth-child(odd),
+body.light .drops-table tr:nth-child(odd),
+html.light .tags-table tr:nth-child(odd),
+body.light .tags-table tr:nth-child(odd) {
+    background: rgba(15, 23, 42, 0.02);
+}
+
+.drops-table tr:hover td,
+.tags-table tr:hover td {
+    background: var(--accent-soft);
+}
+
+.drops-table td:first-child,
+.tags-table td:first-child {
+    font-weight: 600;
+    color: var(--text-main);
+    border-right: 1px solid var(--border);
+}
+
+.drops-table td { width: 50%; }
+.tags-table td:first-child { width: 380px; }
+.drops-table td:last-child { text-align: center; }
+.tags-table td:last-child { overflow-wrap: anywhere; }
+
+.drops-table img {
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    margin-right: 8px;
+    image-rendering: pixelated;
+}
+
+.table-wrapper { overflow-x: auto; }
+.logo { width: 32px; height: 32px; image-rendering: pixelated; }
+
+/* Infobox — macOS Inspector Card */
+.infobox {
+    position: relative;
+    isolation: isolate;
+    flex: 0 0 326px;
+    width: 326px;
+    background: color-mix(in srgb, var(--bg-panel-solid) 66%, transparent);
+    backdrop-filter: blur(24px) saturate(175%);
+    -webkit-backdrop-filter: blur(24px) saturate(175%);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow:
+            0 18px 42px -14px rgba(0, 0, 0, 0.52),
+            0 0 0 0.5px rgba(0, 0, 0, 0.38),
+            inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+html.light .infobox,
+body.light .infobox {
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow:
+            0 14px 34px -14px rgba(15, 23, 42, 0.16),
+            0 0 0 0.5px rgba(15, 23, 42, 0.06),
+            inset 0 1px 0 #ffffff;
+}
+
+.ibox-title {
+    padding: 13px 16px;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    background: var(--accent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), var(--mc-lip);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
+}
+
+.infobox-status {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-slot);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.infobox-status.not-released { color: #facc15; }
+
+/* macOS Segmented Control for Mob Variants */
+.variants {
+    display: flex;
+    gap: 4px;
+    padding: 6px;
+    background: var(--bg-slot);
+    border-bottom: 1px solid var(--border);
+}
+
+.variant {
+    flex: 1;
+    min-width: 0;
+    padding: 6px 6px;
+    font-family: var(--font-display);
+    font-size: 10px;
+    text-align: center;
+    color: var(--text-body);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, transform 0.14s ease;
+}
+
+.variant:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-main);
+}
+
+html.light .variant:hover,
+body.light .variant:hover {
+    background: rgba(15, 23, 42, 0.06);
+}
+
+.variant.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 22px;
+    background: var(--bg-slot);
+    border-bottom: 1px solid var(--border);
+}
+
+.img img,
+.infobox .img img {
+    display: block;
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.3));
+}
+
+.infobox table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.infobox td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.infobox tr:last-child td { border-bottom: none; }
+
+.infobox td:first-child {
+    width: 42%;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: rgba(148, 163, 184, 0.05);
+    border-right: 1px solid var(--border);
+}
+
+.infobox td:last-child { color: var(--text-main); }
+
+/* Tag / ID Chip */
+.tag-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 10px;
+    background: var(--bg-slot);
+    color: var(--text-main);
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.84em;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+/* macOS Frosted Glass Toast Notifications (Sonner) */
+.earthify-toast {
+    background: color-mix(in srgb, var(--bg-panel-solid) 74%, transparent) !important;
+    backdrop-filter: blur(28px) saturate(185%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(185%) !important;
+    border: 1px solid var(--border-strong) !important;
+    border-radius: 14px !important;
+    color: var(--text-main) !important;
+    font-family: var(--font-ui) !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    box-shadow:
+            0 16px 36px -10px rgba(0, 0, 0, 0.52),
+            0 0 0 0.5px rgba(0, 0, 0, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+
+html.light .earthify-toast,
+body.light .earthify-toast {
+    background: rgba(255, 255, 255, 0.82) !important;
+    box-shadow:
+            0 12px 28px -10px rgba(15, 23, 42, 0.18),
+            0 0 0 0.5px rgba(15, 23, 42, 0.08),
+            inset 0 1px 0 #ffffff !important;
+}
+
+/* Back to Top */
+#backToTop {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border: none;
+    background: url("/assets/images/button_up.svg") center/contain no-repeat;
+    image-rendering: pixelated;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+    transition: opacity 0.22s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: 100000;
+}
+
+#backToTop.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#backToTop:hover {
+    transform: translateY(-4px) scale(1.06);
+}
+
+/* ==========================================================================
+   6. ACCESSIBILITY & RESPONSIVE
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 901px) {
+    .search-container { width: 260px; }
+}
+
+@media (max-width: 900px) {
+    .header {
+        height: auto;
+        padding: 10px 14px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .brand { margin-right: auto; }
+
+    .search-container {
+        position: relative;
+        left: auto;
+        transform: none;
+        order: 3;
+        width: 100%;
+    }
+
+    .wrapper {
+        padding: 0 0 92px;
+    }
+
+    .sidebar {
+        bottom: 12px;
+        max-width: calc(100vw - 20px);
+        padding: 5px 6px;
+        gap: 3px;
+    }
+
+    .sidebar a {
+        padding: 7px 11px;
+        font-size: 12.5px;
+    }
+
+    .main {
+        width: calc(100% - 24px);
+        margin: 16px auto 0;
+        padding: 22px 16px 30px;
+        border-radius: 14px;
+    }
+
+    .article {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .infobox {
+        width: 100%;
+        flex: none;
+        order: -1;
+    }
+
+    .tags-table td:first-child { width: 45%; }
+    h1 { font-size: 23px; }
+    h2 { font-size: 17px; }
+}

@@ -1,0 +1,470 @@
+{
+  "routeTitles": {
+    "/mobs/fancy_chicken": {
+      "en": "Fancy Chicken",
+      "ru": "Причудливая курица",
+      "uk": "Модна курка",
+      "be": "Дзіўная курыца",
+      "be-latn": "Dziunaja kuryca",
+      "pl": "Fantazyjna kura"
+    },
+    "/mobs/cluckshroom": {
+      "en": "Cluckshroom",
+      "ru": "Кудахтогриб",
+      "uk": "Кудахтогриб",
+      "be": "Грыбная курыца",
+      "be-latn": "Hrybnaja kuryca",
+      "pl": "Grzybokura"
+    },
+    "/mobs/badger": {
+      "en": "Badger",
+      "ru": "Барсук",
+      "uk": "Борсук",
+      "be": "Барсук",
+      "be-latn": "Barsuk",
+      "pl": "Borsuk"
+    },
+    "/mobs/penguin": {
+      "en": "Penguin",
+      "ru": "Пингвин",
+      "uk": "Пінгвін",
+      "be": "Пінгвін",
+      "be-latn": "Pinhvin",
+      "pl": "Pingwin"
+    },
+    "/mobs/raccoon": {
+      "en": "Raccoon",
+      "ru": "Енот",
+      "uk": "Єнот",
+      "be": "Янот",
+      "be-latn": "Janot",
+      "pl": "Szop"
+    },
+    "/mobs/jolly_llama": {
+      "en": "Jolly Llama",
+      "ru": "Весёлая лама",
+      "uk": "Весела лама",
+      "be": "Вясёлая лама",
+      "be-latn": "Viasiolaja lama",
+      "pl": "Wesoła lama"
+    },
+    "/mobs/duck": {
+      "en": "Duck",
+      "ru": "Утка",
+      "uk": "Качка",
+      "be": "Качка",
+      "be-latn": "Kačka",
+      "pl": "Kaczka"
+    },
+    "/mobs/dyed_cat": {
+      "en": "Dyed Cat",
+      "ru": "Окрашенная кошка",
+      "uk": "Пофарбована кішка",
+      "be": "Фарбаваны кот",
+      "be-latn": "Farbavany kot",
+      "pl": "Farbowany kot"
+    },
+    "/mobs/horned_sheep": {
+      "en": "Horned Sheep",
+      "ru": "Рогатая овца",
+      "uk": "Рогата вівця",
+      "be": "Рагатая авечка",
+      "be-latn": "Rahataja aviečka",
+      "pl": "Rogata owca"
+    },
+    "/mobs/jumbo_rabbit": {
+      "en": "Jumbo Rabbit",
+      "ru": "Большой кролик",
+      "uk": "Гігантський кролик",
+      "be": "Вялікі трус",
+      "be-latn": "Vialiki trus",
+      "pl": "Olbrzymi królik"
+    },
+    "/mobs/wooly_cow": {
+      "en": "Wooly Cow",
+      "ru": "Шерстистая корова",
+      "uk": "Волохата корова",
+      "be": "Шарсцістая карова",
+      "be-latn": "Šarscistaja karova",
+      "pl": "Wełnista krowa"
+    },
+    "/mobs/umbra_cow": {
+      "en": "Umbra Cow",
+      "ru": "Теневая корова",
+      "uk": "Темна корова",
+      "be": "Ценявая карова",
+      "be-latn": "Cieniajavaja karova",
+      "pl": "Krowa cienia"
+    },
+    "/mobs/magma_cow": {
+      "en": "Magma Cow",
+      "ru": "Магмовая корова",
+      "uk": "Магматична корова",
+      "be": "Магмавая карова",
+      "be-latn": "Mahmavaja karova",
+      "pl": "Magmowa krowa"
+    },
+    "/mobs/moobloom": {
+      "en": "Moobloom",
+      "ru": "Коровоцвет",
+      "uk": "Коровоцвіт",
+      "be": "Люцікавая карова",
+      "be-latn": "Liucikavaja karova",
+      "pl": "Kwiatokrowa"
+    },
+    "/mobs/moolip": {
+      "en": "Moolip",
+      "ru": "Мульпан",
+      "uk": "Мульпан",
+      "be": "Мульпан",
+      "be-latn": "Mulpan",
+      "pl": "Tulipanokrowa"
+    },
+    "/mobs/capybara": {
+      "en": "Capybara",
+      "ru": "Капибара",
+      "uk": "Капібара",
+      "be": "Капібара",
+      "be-latn": "Kapibara",
+      "pl": "Kapibara"
+    },
+    "/mobs/skeleton_wolf": {
+      "en": "Skeleton Wolf",
+      "ru": "Волк-скелет",
+      "uk": "Вовк-скелет",
+      "be": "Воўк-шкілет",
+      "be-latn": "Voŭk-škieliet",
+      "pl": "Szkieletowy wilk"
+    },
+    "/mobs/zombified_rabbit": {
+      "en": "Zombified Rabbit",
+      "ru": "Зомби-кролик",
+      "uk": "Зомбований кролик",
+      "be": "Зомбі-трус",
+      "be-latn": "Zombi-trus",
+      "pl": "Zombie królik"
+    },
+    "/mobs/bone_spider": {
+      "en": "Bone Spider",
+      "ru": "Костяной паук",
+      "uk": "Кістяний павук",
+      "be": "Касцяны павук",
+      "be-latn": "Kasciany pavuk",
+      "pl": "Kościany pająk"
+    },
+    "/mobs/viler_witch": {
+      "en": "Viler Witch",
+      "ru": "Мрачная ведьма",
+      "uk": "Підла відьма",
+      "be": "Змрочная ведзьма",
+      "be-latn": "Zmročnaja viedźma",
+      "pl": "Ponura wiedźma"
+    },
+    "/mobs/bouldering_zombie": {
+      "en": "Bouldering Zombie",
+      "ru": "Лазающий зомби",
+      "uk": "Зомбі-скелелаз",
+      "be": "Лазячы мярцвяк",
+      "be-latn": "Laziačy miarcviak",
+      "pl": "Wspinający się zombie"
+    },
+    "/mobs/lobber_zombie": {
+      "en": "Lobber Zombie",
+      "ru": "Гниющий зомби",
+      "uk": "Зомбі-метальник",
+      "be": "Гнілы мярцвяк",
+      "be-latn": "Hnily miarcviak",
+      "pl": "Gnijący zombie"
+    },
+    "/mobs/furnace_golem": {
+      "en": "Furnace Golem",
+      "ru": "Голем-печь",
+      "uk": "Плавильний ґолем",
+      "be": "Голем-печ",
+      "be-latn": "Holiem-pieč",
+      "pl": "Piecowy golem"
+    },
+    "/mobs/brown_bear": {
+      "en": "Brown Bear",
+      "ru": "Бурый медведь",
+      "uk": "Бурий ведмідь",
+      "be": "Буры мядзведзь",
+      "be-latn": "Bury myadzvedz",
+      "pl": "Niedźwiedź brunatny"
+    },
+    "/mobs/owl": {
+      "en": "Owl",
+      "ru": "Сова",
+      "uk": "Сова",
+      "be": "Сава",
+      "be-latn": "Sava",
+      "pl": "Sowa"
+    },
+    "/mobs/doppelganger": {
+      "en": "Doppelganger",
+      "ru": "Доппельгангер",
+      "uk": "Допельгангер",
+      "be": "Допельгангер",
+      "be-latn": "Dopelhangier",
+      "pl": "Sobowtór"
+    },
+    "/biomes/rosewood_grove": {
+      "en": "Rosewood Grove",
+      "ru": "Палисандровая роща",
+      "uk": "Палісандровий гай",
+      "be": "Палісандравы гай",
+      "be-latn": "Palisandravy haj",
+      "pl": "Gaj Palisandrowy"
+    },
+    "/biomes/grain_fields": {
+      "en": "Grain Fields",
+      "ru": "Злаковые поля",
+      "uk": "Злакові поля",
+      "be": "Злакавыя палі",
+      "be-latn": "Zlakavyja pali",
+      "pl": "Pola zbożowe"
+    },
+    "/biomes/fir_highlands": {
+      "en": "Fir Highlands",
+      "ru": "Пихтовое высокогорье",
+      "uk": "Ялицеве високогір'я",
+      "be": "Піхтавае высакагор'е",
+      "be-latn": "Pichtavaje vysakahorje",
+      "pl": "Jodłowe Wyżyny"
+    },
+    "/biomes/river_meadow": {
+      "en": "River Meadow",
+      "ru": "Речные поймы",
+      "uk": "Річкові заплави",
+      "be": "Рачныя поймы",
+      "be-latn": "Račnyja pojmy",
+      "pl": "Nadrzeczne Łąki"
+    },
+    "/items/bestiary": {
+      "en": "Bestiary",
+      "ru": "Бестиарий",
+      "uk": "Бестіарій",
+      "be": "Бестыярый",
+      "be-latn": "Bestyjaryj",
+      "pl": "Bestiariusz"
+    },
+    "/items/fir_oil": {
+      "en": "Fir Oil",
+      "ru": "Пихтовое масло",
+      "uk": "Ялицева олія",
+      "be": "Піхтавы алей",
+      "be-latn": "Pichtavy alej",
+      "pl": "Olej jodłowy"
+    },
+    "/items/rosewood_oil": {
+      "en": "Rosewood Oil",
+      "ru": "Палисандровое масло",
+      "uk": "Палісандрова олія",
+      "be": "Палісандравы алей",
+      "be-latn": "Palisandravy aliej",
+      "pl": "Olej palisandrowy"
+    },
+    "/items/forest_elixir": {
+      "en": "Forest Elixir",
+      "ru": "Лесной эликсир",
+      "uk": "Лісовий еліксир",
+      "be": "Лясны эліксір",
+      "be-latn": "Lasny eliksir",
+      "pl": "Leśny eliksir"
+    },
+    "/items/mountain_elixir": {
+      "en": "Mountain Elixir",
+      "ru": "Горный эликсир",
+      "uk": "Гірський еліксир",
+      "be": "Горны эліксір",
+      "be-latn": "Horny eliksir",
+      "pl": "Górski eliksir"
+    },
+    "/items/mixture": {
+      "en": "Mixture",
+      "ru": "Микстура",
+      "uk": "Мікстура",
+      "be": "Мікстура",
+      "be-latn": "Mikstura",
+      "pl": "Mikstura"
+    },
+    "/items/survivor_medallion": {
+      "en": "Survivor's Medallion",
+      "ru": "Медальон выжившего",
+      "uk": "Медальйон вижилого",
+      "be": "Медальён выжылага",
+      "be-latn": "Miedaljon vyžyłaha",
+      "pl": "Medalion Ocalałego"
+    },
+    "/items/mirror_shard": {
+      "en": "Mirror Shard",
+      "ru": "Осколок отражения",
+      "uk": "Уламок відображення",
+      "be": "Аскепак адлюстравання",
+      "be-latn": "Askepak adliustravannia",
+      "pl": "Odłamek Odbicia"
+    },
+    "/items/rice_bowl": {
+      "en": "Rice Bowl",
+      "ru": "Миска риса",
+      "uk": "Миска рису",
+      "be": "Міска рысу",
+      "be-latn": "Miska rysu",
+      "pl": "Miska ryżu"
+    },
+    "/items/duck_rice_bowl": {
+      "en": "Duck Rice Bowl",
+      "ru": "Рис с уткой и луком",
+      "uk": "Рис із качкою та цибулею",
+      "be": "Рыс з качкай і цыбуляй",
+      "be-latn": "Rys z kačkaj i cybulaj",
+      "pl": "Ryż z kaczką i cebulą"
+    },
+    "/items/hunter_stew": {
+      "en": "Hunter's Stew",
+      "ru": "Охотничье рагу",
+      "uk": "Мисливське рагу",
+      "be": "Паляўнічае рагу",
+      "be-latn": "Palaŭničaje rahu",
+      "pl": "Gulasz myśliwski"
+    },
+    "/items/berry_jam": {
+      "en": "Berry Jam",
+      "ru": "Ягодный джем",
+      "uk": "Ягідний джем",
+      "be": "Ягадны джэм",
+      "be-latn": "Jahadny džem",
+      "pl": "Dżem jagodowy"
+    },
+    "/items/berry_pie": {
+      "en": "Berry Pie",
+      "ru": "Ягодный пирог",
+      "uk": "Ягідний пиріг",
+      "be": "Ягадны пірог",
+      "be-latn": "Jahadny piroh",
+      "pl": "Ciasto jagodowe"
+    },
+    "/items/mahonia_tea": {
+      "en": "Mahonia Tea",
+      "ru": "Чай из магонии",
+      "uk": "Чай із магонії",
+      "be": "Чай з магоніі",
+      "be-latn": "Čaj z mahonii",
+      "pl": "Herbata z mahonii"
+    },
+    "/blocks/extractor": {
+      "en": "Extractor",
+      "ru": "Экстрактор",
+      "uk": "Екстрактор",
+      "be": "Экстрактар",
+      "be-latn": "Ekstraktar",
+      "pl": "Ekstraktor"
+    },
+    "/blocks/feeding_trough": {
+      "en": "Feeding Trough",
+      "ru": "Кормушка",
+      "uk": "Годівниця",
+      "be": "Кармушка",
+      "be-latn": "Karmuška",
+      "pl": "Koryto"
+    }
+  },
+  "recipeItemNames": {
+    "mixture": {
+      "en": "Mixture",
+      "ru": "Микстура",
+      "uk": "Мікстура",
+      "be": "Мікстура",
+      "be-latn": "Mikstura",
+      "pl": "Mikstura"
+    },
+    "survivor_medallion": {
+      "en": "Survivor's Medallion",
+      "ru": "Медальон выжившего",
+      "uk": "Медальйон вижилого",
+      "be": "Медальён выжылага",
+      "be-latn": "Miedaljon vyžyłaha",
+      "pl": "Medalion Ocalałego"
+    },
+    "mountain_elixir": {
+      "en": "Mountain Elixir",
+      "ru": "Горный эликсир",
+      "uk": "Гірський еліксир",
+      "be": "Горны эліксір",
+      "be-latn": "Horny eliksir",
+      "pl": "Górski eliksir"
+    },
+    "forest_elixir": {
+      "en": "Forest Elixir",
+      "ru": "Лесной эликсир",
+      "uk": "Лісовий еліксир",
+      "be": "Лясны эліксір",
+      "be-latn": "Lasny eliksir",
+      "pl": "Leśny eliksir"
+    },
+    "fir_oil": {
+      "en": "Fir Oil",
+      "ru": "Пихтовое масло",
+      "uk": "Ялицева олія",
+      "be": "Піхтавы алей",
+      "be-latn": "Pichtavy alej",
+      "pl": "Olej jodłowy"
+    },
+    "winter_flower": {
+      "en": "Winter Flower",
+      "ru": "Зимний цветок",
+      "uk": "Зимова квітка",
+      "be": "Зімовая кветка",
+      "be-latn": "Zimovaja kvietka",
+      "pl": "Zimowy kwiat"
+    },
+    "mahonia_berries": {
+      "en": "Mahonia Berries",
+      "ru": "Магония",
+      "uk": "Ягоди магонії",
+      "be": "Магонія",
+      "be-latn": "Mahonija",
+      "pl": "Jagody mahonii"
+    },
+    "mahonia_tea": {
+      "en": "Mahonia Tea",
+      "ru": "Чай из магонии",
+      "uk": "Чай із магонії",
+      "be": "Чай з магоніі",
+      "be-latn": "Čaj z mahonii",
+      "pl": "Herbata z mahonii"
+    },
+    "rosewood_oil": {
+      "en": "Rosewood Oil",
+      "ru": "Палисандровое масло",
+      "uk": "Палісандрова олія",
+      "be": "Палісандравы алей",
+      "be-latn": "Palisandravy aliej",
+      "pl": "Olej palisandrowy"
+    },
+    "hunter_stew": {
+      "en": "Hunter's Stew",
+      "ru": "Охотничье рагу",
+      "uk": "Мисливське рагу",
+      "be": "Паляўнічае рагу",
+      "be-latn": "Palaŭničaje rahu",
+      "pl": "Gulasz myśliwski"
+    },
+    "cooked_duck_meat": {
+      "en": "cooked_duck_meat",
+      "ru": "cooked_duck_meat",
+      "uk": "cooked_duck_meat",
+      "be": "cooked_duck_meat",
+      "be-latn": "cooked_duck_meat",
+      "pl": "cooked_duck_meat"
+    },
+    "extractor": {
+      "en": "Extractor",
+      "ru": "Экстрактор",
+      "uk": "Екстрактор",
+      "be": "Экстрактар",
+      "be-latn": "Ekstraktar",
+      "pl": "Ekstraktor"
+    }
+  }
+}
